@@ -1,0 +1,65 @@
+[
+  {
+    "id": "auto-prettier",
+    "name": "Auto Prettier",
+    "description": "Automatically runs Prettier on any file edited or written by Claude, keeping code style consistent without manual intervention.",
+    "category": "formatting",
+    "event": "PostToolUse",
+    "repoUrl": "https://github.com/nicholasgasior/claude-hooks-auto-prettier",
+    "author": "nicholasgasior"
+  },
+  {
+    "id": "protect-env-files",
+    "name": "Protect Env Files",
+    "description": "Blocks Claude from reading or writing .env files, preventing accidental exposure or modification of secrets.",
+    "category": "security",
+    "event": "PreToolUse",
+    "repoUrl": "https://github.com/tddschn/claude-hooks-protect-env",
+    "author": "tddschn"
+  },
+  {
+    "id": "desktop-notify",
+    "name": "Desktop Notify",
+    "description": "Fires a native OS notification (macOS, Linux, Windows) whenever Claude needs your attention or input.",
+    "category": "notifications",
+    "event": "Notification",
+    "repoUrl": "https://github.com/transitive-bullshit/claude-hooks-notify",
+    "author": "transitive-bullshit"
+  },
+  {
+    "id": "bash-audit-log",
+    "name": "Bash Audit Log",
+    "description": "Appends every Bash command Claude runs to a local log file with a timestamp, giving you a full audit trail of shell activity.",
+    "category": "logging",
+    "event": "PostToolUse",
+    "repoUrl": "https://github.com/nicholasgasior/claude-hooks-bash-audit",
+    "author": "nicholasgasior"
+  },
+  {
+    "id": "run-tests-on-stop",
+    "name": "Run Tests on Stop",
+    "description": "Runs the project test suite before Claude finishes responding, catching regressions before they slip through.",
+    "category": "testing",
+    "event": "Stop",
+    "repoUrl": "https://github.com/tddschn/claude-hooks-test-on-stop",
+    "author": "tddschn"
+  },
+  {
+    "id": "context-reinject",
+    "name": "Context Reinject",
+    "description": "Re-injects key project reminders (stack, conventions, sprint focus) into the session after context compaction.",
+    "category": "context",
+    "event": "SessionStart",
+    "repoUrl": "https://github.com/transitive-bullshit/claude-hooks-context-reinject",
+    "author": "transitive-bullshit"
+  },
+  {
+    "id": "block-rm-rf",
+    "name": "Block rm -rf",
+    "description": "Intercepts any Bash command containing rm -rf and blocks it immediately, requiring explicit user approval before deletion.",
+    "category": "security",
+    "event": "PreToolUse",
+    "repoUrl": "https://github.com/nicholasgasior/claude-hooks-block-rm-rf",
+    "author": "nicholasgasior"
+  }
+]
